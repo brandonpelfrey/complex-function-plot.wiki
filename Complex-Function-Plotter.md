@@ -18,11 +18,14 @@ There are a large number of functions and variables at your disposal.
 
 ## Neat Examples
 
-* 
+* [Quadratic and Inverse Functions](http://brandonpelfrey.github.io/complex-function-plot/?expression=el4yIC0gMS96ICsgKDIrdCkqeg==)
+* [Logarithmic Function and Complex-Valued Powers](http://brandonpelfrey.github.io/complex-function-plot/?expression=bG9nKCgyK3QpKnopLWVeeg==)
+* [Rotations By Multiplying Powers of i](http://brandonpelfrey.github.io/complex-function-plot/?expression=eippXigxK3Qp)
+* [Complex-Valued Trigonometric Functions](http://brandonpelfrey.github.io/complex-function-plot/?expression=Y29zKHordCkgLSBzaW4odCsxK3peMik=)
 
 # How does it work?
 This tool runs in real-time thanks to a few other libraries.
 
-1. Expressions given by the user are parsed using the [PEG.js](http://pegjs.org/) library along with a grammar that encapsulates complex-valued arithmetic and functions. The grammar is fed to PEG.js which produces a parser, and that parser is then used to transform mathematical expressions into a WebGL-compatible snippet of code. The generated code is placed into a WebGL shader template and compiled to give a new rendering based on the expression supplied by the user. All of this happens ~instantly, even on a phone.
+1. Expressions given by the user are parsed using the [PEG.js](http://pegjs.org/) library along with a grammar written specifically for this plotter that encapsulates complex-valued arithmetic and functions. The grammar is fed to PEG.js which produces a parser, and that parser is then used to transform mathematical expressions into a WebGL-compatible snippet of code. The generated code is placed into a WebGL shader template and compiled to give a new rendering based on the expression supplied by the user. All of this happens ~instantly, even on a phone.
 2. [THREE.js](http://threejs.org/) is used to set up the full-window Quad, manage GLSL uniforms, shader compilation, etc. (Basically all the boilerplate display logic).
 3. jQuery is used for some very minor setup logic (could be easily removed...)
